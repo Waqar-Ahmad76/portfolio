@@ -230,15 +230,15 @@ A successful dry run confirms auto-renewal is working.
 
 
 ### 2. Editing the Nginx Configuration
-![Nginx Configuration]<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/6257ed54-001a-48b5-8e86-6be90d4d949e" />
+![Nginx Configuration](<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/6257ed54-001a-48b5-8e86-6be90d4d949e" />)
 
 
 ### 3. Website over HTTP (Before SSL)
-![Website over HTTP]<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/32f38829-3b06-4745-9179-ca8e02b3e06f" />
+![Website over HTTP](<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/32f38829-3b06-4745-9179-ca8e02b3e06f" />)
 
 
 ### 4. Website over HTTPS (After Let's Encrypt)
-![Website over HTTPS]<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/d7f7774c-a05c-44a0-b732-d85c99436ed9" />
+![Website over HTTPS](<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/d7f7774c-a05c-44a0-b732-d85c99436ed9" />)
 
 
 ---
