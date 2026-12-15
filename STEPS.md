@@ -9,6 +9,8 @@ A hands-on Cloud & DevOps lab: deploying and securing a static website on an AWS
 ![DuckDNS](https://img.shields.io/badge/DuckDNS-Dynamic%20DNS-yellow)
 
 ---
+**LinkdIn Post** [Here](https://lnkd.in/p/dUcJvjfD)
+
 
 ## Table of Contents
 
